@@ -71,7 +71,8 @@ def _create_google_default_config():
 
 
 def _load_google_config_from_stored_profile(google_config, profile):
-
+    """TODO: Implement this function"""
+    
     def get_or(self, profile, option, default_value):
         if self.has_option(profile, option):
             return self.get(profile, option)
